@@ -1,0 +1,13 @@
+{
+  "name": "standoff-tima-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket backend for STANDOFFЕР VS ТИМА",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
